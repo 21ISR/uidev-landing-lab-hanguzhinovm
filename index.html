@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dota News</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Arial, sans-serif;
+    background: white;
+    color: #333;
+  }
+  header {
+    background: #0066cc;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .logo { font-size: 22px; font-weight: bold; }
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+  }
+  nav a:hover { text-decoration: underline; }
+
+  section {
+    padding: 40px 30px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  h2 {
+    color: #0066cc;
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+
+  #hero {
+    text-align: center;
+    background: #f0f8ff;
+    padding: 60px 20px;
+  }
+  #hero h1 { color: #0066cc; font-size: 36px; margin-bottom: 15px; }
+  #hero p { color: #666; font-size: 16px; }
+
+  .news-item {
+    background: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 4px solid #0066cc;
+  }
+  .news-item h3 { color: #0066cc; margin-bottom: 8px; }
+  .news-item .date { font-size: 12px; color: #999; margin-bottom: 5px; }
+
+  footer {
+    background: #0066cc;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+  }
+  footer a { color: white; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">DOTA NEWS</div>
+  <nav>
+    <a href="#hero">Главная</a>
+    <a href="#news">Новости</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+</header>
+
+<section id="hero">
+  <h1>Новости Dota 2</h1>
+  <p>Всё самое важное из мира Dota</p>
+</section>
+
+<section id="news">
+  <h2>Последние новости</h2>
+  
+  <div class="news-item">
+    <div class="date">18 июня 2026</div>
+    <h3>The International 2026</h3>
+    <p>Valve объявила дату проведения главного турнира года.</p>
+  </div>
+
+  <div class="news-item">
+    <div class="date">15 июня 2026</div>
+    <h3>Новый герой</h3>
+    <p>В игру добавлен 126-й герой с уникальными способностями.</p>
+  </div>
+
+  <div class="news-item">
+    <div class="date">10 июня 2026</div>
+    <h3>Патч 7.38b</h3>
+    <p>Балансные изменения: нерф Pudge, бафф Invoker.</p>
+  </div>
+</section>
+
+<footer id="contacts">
+  <p>📧 dota@news.com | 💬 @dotanews</p>
+  <p style="margin-top:10px;">© 2026 Dota News</p>
+</footer>
+
+</body>
+</html>
